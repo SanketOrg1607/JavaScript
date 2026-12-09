@@ -36,6 +36,7 @@ console.log(count);
     after that letter,digit and the _ ans $ allowed
     case sensitive
     cannot use reserve keywords
+    spaces not allowed
  */
 
     let name = "Sanket";
@@ -45,3 +46,9 @@ console.log(count);
     // let 3_name = "abc" not allowed
     let name2 = "sanket"
     let Name2 = "sanket 2"
+
+    let a1,a2,a3;
+    a1 = 10;
+    a2 = 20;
+    a3 = 30;
+    console.log(a2)
