@@ -52,3 +52,62 @@ console.log(count);
     a2 = 20;
     a3 = 30;
     console.log(a2)
+
+
+    //  var and let
+    var counter = 100;
+    console.log(counter)
+
+    // let
+    let  newCounter = 200
+    console.log(newCounter)
+
+    const PI  = 3.24
+
+// Datatypes - kind of value be stored
+
+// Primitive types
+// 1.Number
+// 2.String
+// 3.boolean
+// 4.undefined - No value unsigned
+// 5.null
+
+let first_name = 'Sanket'
+let age = 30
+let weight= 67.5
+
+console.log(typeof first_name)
+console.log(typeof age)
+console.log(typeof weight)
+
+let isAdmin = true;
+console.log(typeof isAdmin);
+
+console.log(typeof null);
+
+
+// Reference types :
+//  1.Object
+//  2.Array
+
+// Object is used to store the complex data in the form of key and value pairs
+let userAge = 24
+let userName = "Sanket"
+
+let user = {
+    name : "Sanket",
+    age : 24
+}
+console.log(user.age);
+console.log(user.name);
+user.name = "Alice"
+console.log(user.name)
+console.log(user)
+
+// Array used to hold the multiple values
+let fruit1 = "Apple"
+
+let fruit = ['Apple','Mango','Banana']
+console.log(fruit)
+console.log(typeof fruit)
