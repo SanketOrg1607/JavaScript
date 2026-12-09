@@ -29,4 +29,19 @@ console.log(count)
 console.log(count)
 count = 20;
 console.log(count);
-        
+
+// Variables rules
+/* 
+    must start with the letter or $ or _
+    after that letter,digit and the _ ans $ allowed
+    case sensitive
+    cannot use reserve keywords
+ */
+
+    let name = "Sanket";
+    let $name = "Amit"
+    let _name = "Sachin"
+
+    // let 3_name = "abc" not allowed
+    let name2 = "sanket"
+    let Name2 = "sanket 2"
