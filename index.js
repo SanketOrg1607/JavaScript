@@ -111,3 +111,19 @@ let fruit1 = "Apple"
 let fruit = ['Apple','Mango','Banana']
 console.log(fruit)
 console.log(typeof fruit)
+
+/* 
+Expressions :  expression is a valid unit of code that produces the value
+
+Literal : is a fixed value assigned to the variable
+
+operators  : operators are the symbols that perform operations on the  operand
+
+*/ 
+
+
+// Arrays - used to store different values
+let fruits =["apple","banana","orange","grapes"];
+console.log(fruits);
+console.log(fruits[0]);
+console.log(fruits[1]);
