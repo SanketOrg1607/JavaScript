@@ -127,3 +127,24 @@ let fruits =["apple","banana","orange","grapes"];
 console.log(fruits);
 console.log(fruits[0]);
 console.log(fruits[1]);
+
+// Array methods
+// push
+fruits.push("Stawberry");
+console.log(fruits);
+
+// Pop
+// Get the last fruit -- basically removes the last element and return it
+let  lastFruit = fruits.pop();
+console.log(fruits);
+console.log(lastFruit);
+
+// shift 
+// Get the first fruit - add the the element to first
+fruits.shift("Pappya");
+console.log(fruits);
+
+// unshift
+// Remove the first element
+fruits.unshift();
+console.log(fruits);
