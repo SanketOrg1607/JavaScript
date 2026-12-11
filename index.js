@@ -148,3 +148,9 @@ console.log(fruits);
 // Remove the first element
 fruits.unshift();
 console.log(fruits);
+
+// slice
+// lets say fruit2
+let fruits2 = ["apple","banana","cherry","mango"]
+let slicedArray = fruits2.slice(1,3);
+console.log(slicedArray);
